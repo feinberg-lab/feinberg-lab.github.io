@@ -49,7 +49,7 @@ sections:
         <h2 class="join-header">Lab Openings</h2>
         <div class="gold-divider"></div>
         <div class="lab-style-block">
-          <p>The Feinberg Lab has the current openings:
+          <p>The Feinberg Lab has the current openings
 
     Two <a href="https://aprecruit.berkeley.edu/JPF05600" target="_blank">Project Scientist positions</a> at the Assistant, Associate, or Full rank.
 
