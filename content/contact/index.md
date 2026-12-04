@@ -51,9 +51,9 @@ sections:
         <div class="lab-style-block">
           <p>The Feinberg Lab has the current openings:
 
-    - Two <a href="https://aprecruit.berkeley.edu/JPF05600" target="_blank">Project Scientist positions</a> at the Assistant, Associate, or Full rank.
+    Two <a href="https://aprecruit.berkeley.edu/JPF05600" target="_blank">Project Scientist positions</a> at the Assistant, Associate, or Full rank.
 
-    - Two <a href="https://aprecruit.berkeley.edu/JPF05605" target="_blank">Postdoctoral Scholar positions</a>.
+    Two <a href="https://aprecruit.berkeley.edu/JPF05605" target="_blank">Postdoctoral Scholar positions</a>.
         </div>
   - block: markdown
     id: collaborators
