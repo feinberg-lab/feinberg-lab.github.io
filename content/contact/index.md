@@ -49,11 +49,11 @@ sections:
         <h2 class="join-header">Lab Openings</h2>
         <div class="gold-divider"></div>
         <div class="lab-style-block">
-          <p>The Feinberg Lab has the current openings
+          <p>The Feinberg Lab has the current openings</p>
 
-    Two <a href="https://aprecruit.berkeley.edu/JPF05600" target="_blank">Project Scientist positions</a> at the Assistant, Associate, or Full rank.
+    <p>Two <a href="https://aprecruit.berkeley.edu/JPF05600" target="_blank">Project Scientist positions</a> at the Assistant, Associate, or Full rank.</p>
 
-    Two <a href="https://aprecruit.berkeley.edu/JPF05605" target="_blank">Postdoctoral Scholar positions</a>.
+    <p>Two <a href="https://aprecruit.berkeley.edu/JPF05605" target="_blank">Postdoctoral Scholar positions</a>.</p>
         </div>
   - block: markdown
     id: collaborators
